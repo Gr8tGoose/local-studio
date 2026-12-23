@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+*.safetensors
+*.ckpt
+*.part
+*.mp4
+*.png
+*.webp
+*.app/
+.venv/
+.DS_Store
